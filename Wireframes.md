@@ -1,3 +1,1 @@
-
-
-![Wireframes](https://github.com/phayward11/Fabulous-4/assets/158571758/dbaf3f48-6322-458f-ab45-f645e82ba54f)
+![wireframe](https://github.com/phayward11/Fabulous-4/assets/159524150/777e5874-b4ff-458f-96ec-741a10c9c3f5)
