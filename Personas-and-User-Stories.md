@@ -38,3 +38,16 @@ Challenges:
 * As Sofia, I want to be able to see the population living in cities in each region, so I can create reports on each region to create policies for specific regions
 * As Alex, I want the population that speaks Chinese, English, Hindi, Spanish and Arabic, so I can add extra information about the regions on the articles I write
 * As a developer, I want to be able to add/delete new information/dataset, so I can improve, edit and delete any information on the system
+
+# Technical stories
+* User is able to sign up to create his credentials
+* User is able to login using his credentials
+* User is able to create a country report
+* User is able to create a city report
+* User is able to create a capital city report
+* User is able to create a population report
+* User is able to see population
+* User is able to create multiple reports
+* User is able choose how many 
+* Admin is able to add new information into dataset
+* Report's population information are organized from largest to smallest
